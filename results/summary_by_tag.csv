@@ -1,0 +1,11 @@
+model,tag,mean_marked,mean_plain,plain_wins_rate,n_pairs
+labse,IDIOM,0.632,0.271,0.0,2
+labse,KINSHIP,0.766,0.634,0.0,17
+labse,RESPECT,0.764,0.628,0.0,15
+labse,TRADITION,0.781,0.683,0.0,2
+labse,VALUES,0.695,0.514,0.0,3
+mpnet,IDIOM,0.774,0.38,0.0,2
+mpnet,KINSHIP,0.778,0.748,0.353,17
+mpnet,RESPECT,0.791,0.745,0.267,15
+mpnet,TRADITION,0.682,0.77,1.0,2
+mpnet,VALUES,0.794,0.594,0.333,3
