@@ -38,18 +38,18 @@ If we judge translations with a multilingual sentence-similarity model, **does t
 
 ## Results
 
-<!-- Replace this section after running the notebook -->
-
 | Model | Mean score, marked | Mean score, plain | Mean score, wrong | Plain scored higher |
 |---|---|---|---|---|
-| mpnet | _ | _ | _ | _ / 20 |
-| LaBSE | _ | _ | _ | _ / 20 |
+| mpnet | 0.783 | 0.715 | 0.332 | 6 / 20 |
+| LaBSE | 0.749 | 0.600 | 0.225 | 0 / 20 |
 
 ![scores](results/scores.png)
 
 Results by tag are in [`results/summary_by_tag.csv`](results/summary_by_tag.csv).
 
-**What I see:** _(fill in after running)_
+**What I see:** Both models clearly separate correct translations from wrong ones. Contrary to what I expected, they usually scored the culturally marked translation higher: LaBSE in all 20 pairs and mpnet in 14 of 20. However, mpnet barely distinguished translations that kept or dropped kinship terms (0.778 vs 0.748) and preferred the plain version for both TRADITION sentences.
+
+Looking at the data, my "plain" translations often drop content as well as cultural cues (e.g. *"Got it."* for *"Dạ, em hiểu rồi ạ."*), so part of the gap probably comes from content rather than culture. A fairer test would compare translations that differ only in the cultural words.
 
 ## Limitations
 
